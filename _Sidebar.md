@@ -8,9 +8,12 @@
 4. [Requisitos Funcionais](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Requisitos-Funcionais)
 5. [Requisitos Não-Funcionais](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Requisitos-N%C3%A3o%E2%80%90Funcionais)
 
+# Formulário de Casos de Uso:
+
+1. [Formulário de Casos de Uso](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Formul%C3%A1rio-de-Casos-de-Uso)
+
 # Diagramas:
 
 1. [Diagrama de Casos de Uso](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Diagrama-de-Casos-de-Uso)
-1.1 [Formulário de Casos de Uso](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Formul%C3%A1rio-de-Casos-de-Uso)
 2. [Diagrama de Classes](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Diagrama-de-Classes)
 3. [Diagrama de Domínio](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Diagrama-de-Dom%C3%ADnio)

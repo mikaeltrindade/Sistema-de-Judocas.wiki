@@ -1564,7 +1564,7 @@ Lista de aniversariantes do mês | H | 12 | Permite a emissão de lista do filia
 
 <html>
 <head>
-    <style>
+    
         table {
             width: 100%;
             border-collapse: collapse;
@@ -1582,7 +1582,7 @@ Lista de aniversariantes do mês | H | 12 | Permite a emissão de lista do filia
             text-align: center;
             font-weight: bold;
         }
-    </style>
+    
 </head>
 <body>
     <table>

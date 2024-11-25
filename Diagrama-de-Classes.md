@@ -1,0 +1,1 @@
+![Diagrama de Classes Expandido](https://github.com/user-attachments/assets/69359888-bad0-4349-8229-7343daad4539)

@@ -32,11 +32,6 @@ xmlns="http://www.w3.org/TR/REC-html40">
 <meta name=Originator content="Microsoft Word 15">
 <link rel=File-List
 href="file:///C:/Users/lucas/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<!--[if gte mso 9]><xml>
- <o:OfficeDocumentSettings>
-  <o:TargetScreenSize>800x600</o:TargetScreenSize>
- </o:OfficeDocumentSettings>
-</xml><![endif]-->
 <link rel=themeData
 href="file:///C:/Users/lucas/AppData/Local/Temp/msohtmlclip1/01/clip_themedata.thmx">
 <link rel=colorSchemeMapping
@@ -90,9 +85,9 @@ href="file:///C:/Users/lucas/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
   <w:LsdException Locked="false" Priority="9" QFormat="true" Name="heading 1"/>
   <w:LsdException Locked="false" Priority="9" SemiHidden="true"
    UnhideWhenUsed="true" QFormat="true" Name="heading 2"/>
-  <w:LsdException Locked="false" Priority="0" SemiHidden="true"
+  <w:LsdException Locked="false" Priority="9" SemiHidden="true"
    UnhideWhenUsed="true" QFormat="true" Name="heading 3"/>
-  <w:LsdException Locked="false" Priority="0" SemiHidden="true"
+  <w:LsdException Locked="false" Priority="9" SemiHidden="true"
    UnhideWhenUsed="true" QFormat="true" Name="heading 4"/>
   <w:LsdException Locked="false" Priority="9" SemiHidden="true"
    UnhideWhenUsed="true" QFormat="true" Name="heading 5"/>
@@ -213,7 +208,7 @@ href="file:///C:/Users/lucas/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
    Name="Closing"/>
   <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
    Name="Signature"/>
-  <w:LsdException Locked="false" Priority="0" SemiHidden="true"
+  <w:LsdException Locked="false" Priority="1" SemiHidden="true"
    UnhideWhenUsed="true" Name="Default Paragraph Font"/>
   <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
    Name="Body Text"/>
@@ -662,7 +657,7 @@ href="file:///C:/Users/lucas/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
    Name="Smart Link"/>
  </w:LatentStyles>
 </xml><![endif]-->
-
+<style>
 <!--
  /* Font Definitions */
  @font-face
@@ -679,32 +674,62 @@ href="file:///C:/Users/lucas/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
 	mso-generic-font-family:swiss;
 	mso-font-pitch:variable;
 	mso-font-signature:-1610610945 1073750107 16 0 415 0;}
+@font-face
+	{font-family:"Arial Unicode MS";
+	panose-1:2 11 6 4 2 2 2 2 2 4;
+	mso-font-alt:Arial;
+	mso-font-charset:0;
+	mso-generic-font-family:swiss;
+	mso-font-pitch:variable;
+	mso-font-signature:0 0 0 0 0 0;}
+@font-face
+	{font-family:Thorndale;
+	mso-font-alt:"Times New Roman";
+	mso-font-charset:0;
+	mso-generic-font-family:roman;
+	mso-font-pitch:variable;
+	mso-font-signature:0 0 0 0 0 0;}
+@font-face
+	{font-family:"HG Mincho Light J";
+	mso-font-charset:0;
+	mso-generic-font-family:auto;
+	mso-font-pitch:variable;
+	mso-font-signature:0 0 0 0 0 0;}
  /* Style Definitions */
  p.MsoNormal, li.MsoNormal, div.MsoNormal
 	{mso-style-unhide:no;
 	mso-style-qformat:yes;
 	mso-style-parent:"";
 	margin:0cm;
-	mso-pagination:widow-orphan;
-	background:white;
-	mso-shading:windowtext;
-	mso-pattern:solid white;
+	mso-pagination:none;
+	mso-hyphenate:none;
+	text-autospace:ideograph-other;
 	font-size:12.0pt;
-	font-family:"Times New Roman",serif;
-	mso-fareast-font-family:"Times New Roman";
-	background:white;
-	mso-shading:windowtext;
-	mso-pattern:solid white;
-	mso-ansi-language:RU;
-	mso-fareast-language:RU;}
+	font-family:"Thorndale",serif;
+	mso-fareast-font-family:"HG Mincho Light J";
+	mso-bidi-font-family:"Arial Unicode MS";
+	color:black;
+	mso-font-kerning:1.5pt;
+	mso-ansi-language:EN-US;}
 .MsoChpDefault
 	{mso-style-type:export-only;
 	mso-default-props:yes;
-	font-size:10.0pt;
-	mso-ansi-font-size:10.0pt;
-	mso-bidi-font-size:10.0pt;
-	mso-font-kerning:0pt;
-	mso-ligatures:none;}
+	font-size:12.0pt;
+	mso-ansi-font-size:12.0pt;
+	mso-bidi-font-size:12.0pt;
+	font-family:"Thorndale",serif;
+	mso-ascii-font-family:Thorndale;
+	mso-fareast-font-family:"HG Mincho Light J";
+	mso-hansi-font-family:Thorndale;
+	mso-bidi-font-family:"Arial Unicode MS";
+	color:black;
+	mso-font-kerning:1.5pt;
+	mso-ligatures:none;
+	mso-ansi-language:EN-US;}
+.MsoPapDefault
+	{mso-style-type:export-only;
+	mso-pagination:none;
+	text-autospace:ideograph-other;}
 @page WordSection1
 	{size:612.0pt 792.0pt;
 	margin:70.85pt 3.0cm 70.85pt 3.0cm;
@@ -714,7 +739,7 @@ href="file:///C:/Users/lucas/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
 div.WordSection1
 	{page:WordSection1;}
 -->
-
+</style>
 <!--[if gte mso 10]>
 <style>
  /* Style Definitions */
@@ -727,10 +752,14 @@ div.WordSection1
 	mso-style-parent:"";
 	mso-padding-alt:0cm 5.4pt 0cm 5.4pt;
 	mso-para-margin:0cm;
-	mso-pagination:widow-orphan;
-	font-size:10.0pt;
-	font-family:"Times New Roman",serif;}
-
+	mso-pagination:none;
+	text-autospace:ideograph-other;
+	font-size:12.0pt;
+	font-family:"Thorndale",serif;
+	color:black;
+	mso-font-kerning:1.5pt;
+	mso-ansi-language:EN-US;}
+</style>
 <![endif]-->
 </head>
 
@@ -740,12 +769,13 @@ div.WordSection1
 
 Acrônimos/Abreviação | Termo Expandido
 -- | --
-FPIJ | Federação   Piauiense de Judô do Piauí
-SGBD | Sistema   Gerenciador de Banco de Dados
-RF | Requisito   Funcional
-RNF | Requisito   Não Funcional
-Banco de   Dados Embarcado | Banco de   dados embutido   na aplicação, sem a necessidade de uma instalação à parte
-GUI | Interface   Gráfica de Usuário (Graphic User Interface)
+FPIJ | Federação Piauiense de Judô do Piauí
+SGBD | Sistema Gerenciador de Banco de Dados
+RF | Requisito Funcional
+RNF | Requisito Não Funcional
+Banco de Dados Embarcado | Banco de dados embutido na aplicação, sem a   necessidade de uma instalação à parte
+GUI | Interface Gráfica de Usuário (Graphic User   Interface)
+Entidades | Academias, escolas e outros lugares onde um   professor dá aulas
 
 
 
@@ -753,3 +783,4 @@ GUI | Interface   Gráfica de Usuário (Graphic User Interface)
 </body>
 
 </html>
+

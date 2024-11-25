@@ -660,7 +660,7 @@ href="file:///C:/Users/lucas/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
    Name="Smart Link"/>
  </w:LatentStyles>
 </xml><![endif]-->
-<style>
+
 <!--
  /* Font Definitions */
  @font-face
@@ -728,7 +728,7 @@ div.WordSection1
 	mso-pagination:widow-orphan;
 	font-size:10.0pt;
 	font-family:"Times New Roman",serif;}
-</style>
+
 <![endif]-->
 </head>
 

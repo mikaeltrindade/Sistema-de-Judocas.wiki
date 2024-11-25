@@ -1564,25 +1564,7 @@ Lista de aniversariantes do mês | H | 12 | Permite a emissão de lista do filia
 
 <html>
 <head>
-    <style>
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            font-family: Verdana, sans-serif;
-            font-size: 10pt;
-        }
-        th, td {
-            border: 1px solid black;
-            padding: 8px;
-            text-align: left;
-            vertical-align: middle;
-        }
-        th {
-            background-color: #f2f2f2;
-            text-align: center;
-            font-weight: bold;
-        }
-    </style>
+   
 </head>
 <body>
     

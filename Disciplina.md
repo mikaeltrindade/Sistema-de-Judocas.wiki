@@ -68,10 +68,9 @@ td
 <body link="#0563C1" vlink="#954F72">
 
 
-Código   da Disciplina | CC8550
--- | --
-Nome da   Discplina | Simulação e Teste de   Software
-Professor(a) | Calebe   de Paula Bianchini
+Código   da Disciplina | Nome da   Discplina | Professor(a)
+-- | -- | --
+CC8550 | Simulação e Teste de   Software | Calebe   de Paula Bianchini
 
 
 

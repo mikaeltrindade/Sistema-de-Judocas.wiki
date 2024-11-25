@@ -2,6 +2,7 @@
 
 1. [Home](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki)
 2. [Equipe](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Equipe)
+3. [Disciplina](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Disciplina)
 
 # Documentações:
 

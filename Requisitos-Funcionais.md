@@ -1562,47 +1562,22 @@ Lista de aniversariantes do mês | H | 12 | Permite a emissão de lista do filia
 
 **4.4 Aplicações**
 
-<html>
-<head>
-    
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            font-family: Verdana, sans-serif;
-            font-size: 10pt;
-        }
-        th, td {
-            border: 1px solid black;
-            padding: 8px;
-            text-align: left;
-            vertical-align: middle;
-        }
-        th {
-            background-color: #f2f2f2;
-            text-align: center;
-            font-weight: bold;
-        }
-    
-</head>
-<body>
-    <table>
-        <tr>
-            <th rowspan="2">Nome da Aplicação</th>
-            <th>Descrição</th>
-        </tr>
-        <tr>
-            <td>Casos de Uso</td>
-        </tr>
-        <tr>
-            <td rowspan="2">JitaKyoei</td>
-            <td>Aplicação desktop para gerenciar as transações de inserção, edição, busca e deleção de Filiados e Entidades.</td>
-        </tr>
-        <tr>
-            <td>Utiliza os Casos de Uso: E1, E2, E3, E4, E5, E6, E7, E8, E9, E10, E11, E12, H13, H14, H15</td>
-        </tr>
-    </table>
-</body>
-</html>
+<table border="1" cellspacing="0" cellpadding="8">
+    <tr>
+        <th rowspan="2">Nome da Aplicação</th>
+        <th>Descrição</th>
+    </tr>
+    <tr>
+        <td>Casos de Uso</td>
+    </tr>
+    <tr>
+        <td rowspan="2">JitaKyoei</td>
+        <td>Aplicação desktop para gerenciar as transações de inserção, edição, busca e deleção de Filiados e Entidades.</td>
+    </tr>
+    <tr>
+        <td>Utiliza os Casos de Uso: E1, E2, E3, E4, E5, E6, E7, E8, E9, E10, E11, E12, H13, H14, H15</td>
+    </tr>
+</table>
 
 
 **4.5 Requisitos detalhados de Casos de Uso**

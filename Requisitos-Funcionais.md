@@ -1585,7 +1585,7 @@ Lista de aniversariantes do mês | H | 12 | Permite a emissão de lista do filia
     </style>
 </head>
 <body>
-    <h2>4.4 Aplicações</h2>
+    
     <table>
         <tr>
             <th rowspan="2">Nome da Aplicação</th>

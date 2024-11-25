@@ -1,4 +1,4 @@
-[Home](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki)
+1. [Home](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki)
 
 # Documentações:
 

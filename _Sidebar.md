@@ -20,3 +20,4 @@
 
 1. [Formulário de Casos de Uso](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Formul%C3%A1rio-de-Casos-de-Uso)
 
+# Testes:

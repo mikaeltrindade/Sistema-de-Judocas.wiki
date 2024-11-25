@@ -1562,153 +1562,48 @@ Lista de aniversariantes do mês | H | 12 | Permite a emissão de lista do filia
 
 **4.4 Aplicações**
 
-<html xmlns:v="urn:schemas-microsoft-com:vml"
-xmlns:o="urn:schemas-microsoft-com:office:office"
-xmlns:x="urn:schemas-microsoft-com:office:excel"
-xmlns="http://www.w3.org/TR/REC-html40">
+<html>
 
 <head>
-
-<meta name=ProgId content=Excel.Sheet>
-<meta name=Generator content="Microsoft Excel 15">
-<link id=Main-File rel=Main-File
-href="file:///C:/Users/lucas/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
-<link rel=File-List
-href="file:///C:/Users/lucas/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
-<!--table
-	{mso-displayed-decimal-separator:"\,";
-	mso-displayed-thousand-separator:"\.";}
-@page
-	{margin:.79in .51in .79in .51in;
-	mso-header-margin:.31in;
-	mso-footer-margin:.31in;}
-tr
-	{mso-height-source:auto;}
-col
-	{mso-width-source:auto;}
-br
-	{mso-data-placement:same-cell;}
-td
-	{padding-top:1px;
-	padding-right:1px;
-	padding-left:1px;
-	mso-ignore:padding;
-	color:black;
-	font-size:11.0pt;
-	font-weight:400;
-	font-style:normal;
-	text-decoration:none;
-	font-family:Calibri, sans-serif;
-	mso-font-charset:0;
-	mso-number-format:General;
-	text-align:general;
-	vertical-align:bottom;
-	border:none;
-	mso-background-source:auto;
-	mso-pattern:auto;
-	mso-protection:locked visible;
-	white-space:nowrap;
-	mso-rotate:0;}
-.xl65
-	{color:black;
-	font-size:10.0pt;
-	font-weight:700;
-	font-family:Verdana, sans-serif;
-	mso-font-charset:0;
-	text-align:center;
-	vertical-align:middle;
-	border-top:1.0pt solid black;
-	border-right:1.0pt solid black;
-	border-bottom:1.0pt solid black;
-	border-left:none;
-	white-space:normal;}
-.xl66
-	{color:black;
-	font-size:10.0pt;
-	font-weight:700;
-	font-family:Verdana, sans-serif;
-	mso-font-charset:0;
-	text-align:center;
-	vertical-align:middle;
-	border-top:none;
-	border-right:1.0pt solid black;
-	border-bottom:1.0pt solid black;
-	border-left:none;
-	white-space:normal;}
-.xl67
-	{color:black;
-	font-size:10.0pt;
-	font-family:Verdana, sans-serif;
-	mso-font-charset:0;
-	vertical-align:middle;
-	border-top:none;
-	border-right:1.0pt solid black;
-	border-bottom:1.0pt solid black;
-	border-left:none;
-	white-space:normal;}
-.xl68
-	{color:black;
-	font-size:10.0pt;
-	font-family:Verdana, sans-serif;
-	mso-font-charset:0;
-	vertical-align:middle;
-	border-top:none;
-	border-right:1.0pt solid black;
-	border-bottom:1.0pt solid black;
-	border-left:1.0pt solid black;
-	white-space:normal;}
-.xl69
-	{color:black;
-	font-size:10.0pt;
-	font-weight:700;
-	font-family:Verdana, sans-serif;
-	mso-font-charset:0;
-	vertical-align:middle;
-	border-top:none;
-	border-right:1.0pt solid black;
-	border-bottom:1.0pt solid black;
-	border-left:1.0pt solid black;
-	white-space:normal;}
-.xl70
-	{color:black;
-	font-size:10.0pt;
-	font-weight:700;
-	font-family:Verdana, sans-serif;
-	mso-font-charset:0;
-	text-align:center;
-	border-top:1.0pt solid black;
-	border-right:1.0pt solid black;
-	border-bottom:none;
-	border-left:1.0pt solid black;
-	white-space:normal;}
-.xl71
-	{color:black;
-	font-size:10.0pt;
-	font-family:Verdana, sans-serif;
-	mso-font-charset:0;
-	text-align:center;
-	border-top:1.0pt solid black;
-	border-right:1.0pt solid black;
-	border-bottom:none;
-	border-left:1.0pt solid black;
-	white-space:normal;}
--->
-</style>
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-family: Verdana, sans-serif;
+            font-size: 10pt;
+        }
+        th, td {
+            border: 1px solid black;
+            padding: 8px;
+            text-align: left;
+        }
+        th {
+            background-color: #f2f2f2;
+            text-align: center;
+            font-weight: bold;
+        }
+    </style>
 </head>
 
-<body link="#0563C1" vlink="#954F72" lang=PT-BR style='tab-interval:35.4pt;
-word-wrap:break-word'>
-
-
-Nome da Aplicação | Descrição
--- | --
-  | Casos de Uso
-JitaKyoei | Aplicação desktop para gerenciar   as  transações de inserção, edição, busca e deleção de Filiados e   Entidades.
-  | Utiliza os Casos de Uso: E1, E2,   E3, E4, E5, E6, E7, E8, E9, E10, E11, E12, H13, H14, H15
-
-
-
+<body>
+    <h2>4.4 Aplicações</h2>
+    <table>
+        <tr>
+            <th>Nome da Aplicação</th>
+            <th>Descrição</th>
+        </tr>
+        <tr>
+            <td>Casos de Uso</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>JitaKyoei</td>
+            <td>
+                Aplicação desktop para gerenciar as transações de inserção, edição, busca e deleção de Filiados e Entidades.<br>
+                Utiliza os Casos de Uso: E1, E2, E3, E4, E5, E6, E7, E8, E9, E10, E11, E12, H13, H14, H15
+            </td>
+        </tr>
+    </table>
 </body>
 
 </html>

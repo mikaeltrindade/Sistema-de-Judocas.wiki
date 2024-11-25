@@ -1575,7 +1575,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/lucas/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/lucas/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-
+<style>
 <!--table
 	{mso-displayed-decimal-separator:"\,";
 	mso-displayed-thousand-separator:"\.";}
@@ -1610,7 +1610,7 @@ td
 	mso-protection:locked visible;
 	white-space:nowrap;
 	mso-rotate:0;}
-.xl63
+.xl65
 	{color:black;
 	font-size:10.0pt;
 	font-weight:700;
@@ -1619,30 +1619,6 @@ td
 	text-align:center;
 	vertical-align:middle;
 	border-top:1.0pt solid black;
-	border-right:1.0pt solid black;
-	border-bottom:1.0pt solid black;
-	border-left:none;
-	white-space:normal;}
-.xl64
-	{color:black;
-	font-size:10.0pt;
-	font-weight:700;
-	font-family:Verdana, sans-serif;
-	mso-font-charset:0;
-	text-align:center;
-	vertical-align:middle;
-	border-top:none;
-	border-right:1.0pt solid black;
-	border-bottom:1.0pt solid black;
-	border-left:none;
-	white-space:normal;}
-.xl65
-	{color:black;
-	font-size:10.0pt;
-	font-family:Verdana, sans-serif;
-	mso-font-charset:0;
-	vertical-align:middle;
-	border-top:none;
 	border-right:1.0pt solid black;
 	border-bottom:1.0pt solid black;
 	border-left:none;
@@ -1655,23 +1631,21 @@ td
 	mso-font-charset:0;
 	text-align:center;
 	vertical-align:middle;
-	border-top:1.0pt solid black;
+	border-top:none;
 	border-right:1.0pt solid black;
-	border-bottom:none;
-	border-left:1.0pt solid black;
+	border-bottom:1.0pt solid black;
+	border-left:none;
 	white-space:normal;}
 .xl67
 	{color:black;
 	font-size:10.0pt;
-	font-weight:700;
 	font-family:Verdana, sans-serif;
 	mso-font-charset:0;
-	text-align:center;
 	vertical-align:middle;
 	border-top:none;
 	border-right:1.0pt solid black;
 	border-bottom:1.0pt solid black;
-	border-left:1.0pt solid black;
+	border-left:none;
 	white-space:normal;}
 .xl68
 	{color:black;
@@ -1679,14 +1653,15 @@ td
 	font-family:Verdana, sans-serif;
 	mso-font-charset:0;
 	vertical-align:middle;
-	border-top:1.0pt solid black;
+	border-top:none;
 	border-right:1.0pt solid black;
-	border-bottom:none;
+	border-bottom:1.0pt solid black;
 	border-left:1.0pt solid black;
 	white-space:normal;}
 .xl69
 	{color:black;
 	font-size:10.0pt;
+	font-weight:700;
 	font-family:Verdana, sans-serif;
 	mso-font-charset:0;
 	vertical-align:middle;
@@ -1695,8 +1670,31 @@ td
 	border-bottom:1.0pt solid black;
 	border-left:1.0pt solid black;
 	white-space:normal;}
+.xl70
+	{color:black;
+	font-size:10.0pt;
+	font-weight:700;
+	font-family:Verdana, sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	border-top:1.0pt solid black;
+	border-right:1.0pt solid black;
+	border-bottom:none;
+	border-left:1.0pt solid black;
+	white-space:normal;}
+.xl71
+	{color:black;
+	font-size:10.0pt;
+	font-family:Verdana, sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	border-top:1.0pt solid black;
+	border-right:1.0pt solid black;
+	border-bottom:none;
+	border-left:1.0pt solid black;
+	white-space:normal;}
 -->
-
+</style>
 </head>
 
 <body link="#0563C1" vlink="#954F72" lang=PT-BR style='tab-interval:35.4pt;
@@ -1705,9 +1703,9 @@ word-wrap:break-word'>
 
 Nome da Aplicação | Descrição
 -- | --
-Casos de Uso
+  | Casos de Uso
 JitaKyoei | Aplicação desktop para gerenciar   as  transações de inserção, edição, busca e deleção de Filiados e   Entidades.
-Utiliza   os Casos de Uso: E1, E2, E3, E4, E5, E6, E7, E8, E9, E10, E11, E12, H13, H14,   H15
+  | Utiliza os Casos de Uso: E1, E2,   E3, E4, E5, E6, E7, E8, E9, E10, E11, E12, H13, H14, H15
 
 
 

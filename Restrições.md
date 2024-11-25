@@ -1,3 +1,5 @@
+**2. Restrições**
+
 **2.1 Restrições de Equipe e Processo de Desenvolvimento**
 
 Uma restrição é o fato de a equipe ser formada por apenas dois desenvolvedores, que ficaram responsáveis tanto pela parte de projeto do sistema, quanto pela administração do banco de dados e pela implementação do sistema.

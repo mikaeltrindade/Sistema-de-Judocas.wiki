@@ -1,7 +1,7 @@
 # Início:
 
-[Home](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki)
-[Equipe](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Equipe)
+1. [Home](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki)
+2. [Equipe](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Equipe)
 
 # Documentações:
 

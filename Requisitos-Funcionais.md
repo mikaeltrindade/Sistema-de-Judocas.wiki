@@ -653,7 +653,7 @@ href="file:///C:/Users/lucas/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
    Name="Smart Link"/>
  </w:LatentStyles>
 </xml><![endif]-->
-<style>
+
 <!--
  /* Font Definitions */
  @font-face
@@ -735,9 +735,9 @@ href="file:///C:/Users/lucas/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
 div.WordSection1
 	{page:WordSection1;}
 -->
-</style>
+
 <!--[if gte mso 10]>
-<style>
+
  /* Style Definitions */
  table.MsoNormalTable
 	{mso-style-name:"Tabela normal";
@@ -755,7 +755,7 @@ div.WordSection1
 	color:black;
 	mso-font-kerning:1.5pt;
 	mso-ansi-language:EN-US;}
-</style>
+
 <![endif]-->
 </head>
 

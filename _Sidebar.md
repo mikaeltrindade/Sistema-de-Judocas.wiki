@@ -1,6 +1,6 @@
 [Home](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki)
 
-Documentações:
+# Documentações:
 
 [Introdução](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Introdu%C3%A7%C3%A3o)
 
@@ -12,7 +12,7 @@ Documentações:
 
 [Requisitos Não-Funcionais](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Requisitos-N%C3%A3o%E2%80%90Funcionais)
 
-Diagramas:
+# Diagramas:
 
 [Diagrama de Casos de Uso](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Diagrama-de-Casos-de-Uso)
 

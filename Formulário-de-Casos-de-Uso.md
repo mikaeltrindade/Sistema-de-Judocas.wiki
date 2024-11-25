@@ -635,7 +635,7 @@ href="file:///C:/Users/lucas/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
    Name="Smart Link"/>
  </w:LatentStyles>
 </xml><![endif]-->
-<style>
+
 <!--
  /* Font Definitions */
  @font-face
@@ -768,9 +768,9 @@ p.Standard, li.Standard, div.Standard
 div.WordSection1
 	{page:WordSection1;}
 -->
-</style>
+
 <!--[if gte mso 10]>
-<style>
+
  /* Style Definitions */
  table.MsoNormalTable
 	{mso-style-name:"Tabela normal";
@@ -791,7 +791,7 @@ div.WordSection1
 	mso-ansi-language:EN-US;
 	mso-fareast-language:#1000;
 	mso-bidi-language:#1000;}
-</style>
+
 <![endif]-->
 </head>
 
@@ -1459,7 +1459,7 @@ href="file:///C:/Users/lucas/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
    Name="Smart Link"/>
  </w:LatentStyles>
 </xml><![endif]-->
-<style>
+
 <!--
  /* Font Definitions */
  @font-face
@@ -1592,9 +1592,9 @@ p.Standard, li.Standard, div.Standard
 div.WordSection1
 	{page:WordSection1;}
 -->
-</style>
+
 <!--[if gte mso 10]>
-<style>
+
  /* Style Definitions */
  table.MsoNormalTable
 	{mso-style-name:"Tabela normal";
@@ -1615,7 +1615,7 @@ div.WordSection1
 	mso-ansi-language:EN-US;
 	mso-fareast-language:#1000;
 	mso-bidi-language:#1000;}
-</style>
+
 <![endif]-->
 </head>
 
@@ -2284,7 +2284,7 @@ href="file:///C:/Users/lucas/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
    Name="Smart Link"/>
  </w:LatentStyles>
 </xml><![endif]-->
-<style>
+
 <!--
  /* Font Definitions */
  @font-face
@@ -2417,9 +2417,9 @@ p.Standard, li.Standard, div.Standard
 div.WordSection1
 	{page:WordSection1;}
 -->
-</style>
+
 <!--[if gte mso 10]>
-<style>
+
  /* Style Definitions */
  table.MsoNormalTable
 	{mso-style-name:"Tabela normal";
@@ -2440,7 +2440,7 @@ div.WordSection1
 	mso-ansi-language:EN-US;
 	mso-fareast-language:#1000;
 	mso-bidi-language:#1000;}
-</style>
+
 <![endif]-->
 </head>
 
@@ -3109,7 +3109,7 @@ href="file:///C:/Users/lucas/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
    Name="Smart Link"/>
  </w:LatentStyles>
 </xml><![endif]-->
-<style>
+
 <!--
  /* Font Definitions */
  @font-face
@@ -3242,9 +3242,9 @@ p.Standard, li.Standard, div.Standard
 div.WordSection1
 	{page:WordSection1;}
 -->
-</style>
+
 <!--[if gte mso 10]>
-<style>
+
  /* Style Definitions */
  table.MsoNormalTable
 	{mso-style-name:"Tabela normal";
@@ -3265,7 +3265,7 @@ div.WordSection1
 	mso-ansi-language:EN-US;
 	mso-fareast-language:#1000;
 	mso-bidi-language:#1000;}
-</style>
+
 <![endif]-->
 </head>
 
@@ -3934,7 +3934,7 @@ href="file:///C:/Users/lucas/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
    Name="Smart Link"/>
  </w:LatentStyles>
 </xml><![endif]-->
-<style>
+
 <!--
  /* Font Definitions */
  @font-face
@@ -4067,9 +4067,9 @@ p.Standard, li.Standard, div.Standard
 div.WordSection1
 	{page:WordSection1;}
 -->
-</style>
+
 <!--[if gte mso 10]>
-<style>
+
  /* Style Definitions */
  table.MsoNormalTable
 	{mso-style-name:"Tabela normal";
@@ -4090,7 +4090,7 @@ div.WordSection1
 	mso-ansi-language:EN-US;
 	mso-fareast-language:#1000;
 	mso-bidi-language:#1000;}
-</style>
+
 <![endif]-->
 </head>
 
@@ -4759,7 +4759,7 @@ href="file:///C:/Users/lucas/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
    Name="Smart Link"/>
  </w:LatentStyles>
 </xml><![endif]-->
-<style>
+
 <!--
  /* Font Definitions */
  @font-face
@@ -4892,9 +4892,9 @@ p.Standard, li.Standard, div.Standard
 div.WordSection1
 	{page:WordSection1;}
 -->
-</style>
+
 <!--[if gte mso 10]>
-<style>
+
  /* Style Definitions */
  table.MsoNormalTable
 	{mso-style-name:"Tabela normal";
@@ -4915,7 +4915,7 @@ div.WordSection1
 	mso-ansi-language:EN-US;
 	mso-fareast-language:#1000;
 	mso-bidi-language:#1000;}
-</style>
+
 <![endif]-->
 </head>
 
@@ -5584,7 +5584,7 @@ href="file:///C:/Users/lucas/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
    Name="Smart Link"/>
  </w:LatentStyles>
 </xml><![endif]-->
-<style>
+
 <!--
  /* Font Definitions */
  @font-face
@@ -5717,9 +5717,9 @@ p.Standard, li.Standard, div.Standard
 div.WordSection1
 	{page:WordSection1;}
 -->
-</style>
+
 <!--[if gte mso 10]>
-<style>
+
  /* Style Definitions */
  table.MsoNormalTable
 	{mso-style-name:"Tabela normal";
@@ -5740,7 +5740,7 @@ div.WordSection1
 	mso-ansi-language:EN-US;
 	mso-fareast-language:#1000;
 	mso-bidi-language:#1000;}
-</style>
+
 <![endif]-->
 </head>
 
@@ -6409,7 +6409,7 @@ href="file:///C:/Users/lucas/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
    Name="Smart Link"/>
  </w:LatentStyles>
 </xml><![endif]-->
-<style>
+
 <!--
  /* Font Definitions */
  @font-face
@@ -6542,9 +6542,9 @@ p.Standard, li.Standard, div.Standard
 div.WordSection1
 	{page:WordSection1;}
 -->
-</style>
+
 <!--[if gte mso 10]>
-<style>
+
  /* Style Definitions */
  table.MsoNormalTable
 	{mso-style-name:"Tabela normal";
@@ -6565,7 +6565,7 @@ div.WordSection1
 	mso-ansi-language:EN-US;
 	mso-fareast-language:#1000;
 	mso-bidi-language:#1000;}
-</style>
+
 <![endif]-->
 </head>
 
@@ -7234,7 +7234,7 @@ href="file:///C:/Users/lucas/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
    Name="Smart Link"/>
  </w:LatentStyles>
 </xml><![endif]-->
-<style>
+
 <!--
  /* Font Definitions */
  @font-face
@@ -7367,9 +7367,9 @@ p.Standard, li.Standard, div.Standard
 div.WordSection1
 	{page:WordSection1;}
 -->
-</style>
+
 <!--[if gte mso 10]>
-<style>
+
  /* Style Definitions */
  table.MsoNormalTable
 	{mso-style-name:"Tabela normal";
@@ -7390,7 +7390,7 @@ div.WordSection1
 	mso-ansi-language:EN-US;
 	mso-fareast-language:#1000;
 	mso-bidi-language:#1000;}
-</style>
+
 <![endif]-->
 </head>
 

@@ -24,7 +24,7 @@ Verificar a funcionalidade, desempenho e conformidade do sistema **JitaKyoei** e
 
 * Não serão testadas:
 
-* * Atualizações futuras ou integrações externas não descritas na documentação.
+* *Atualizações futuras ou integrações externas não descritas na documentação.
 
 **4. Critérios de Aceitação**
 

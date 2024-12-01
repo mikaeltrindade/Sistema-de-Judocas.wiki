@@ -24,6 +24,4 @@
 
 # Testes:
 
-1. 
-2. 
-3. 
+* https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Especifica%C3%A7%C3%A3o-de-Teste-de-Sistema

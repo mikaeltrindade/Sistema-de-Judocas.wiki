@@ -17,10 +17,10 @@ Verificar a funcionalidade, desempenho e conformidade do sistema **JitaKyoei** e
 
 * Funcionalidades abrangidas:
 
-* * Cadastro, busca, atualização e remoção de alunos, professores e entidades.
-* * Emissão de carteiras de filiação.
-* * Emissão de relatórios (ex.: aniversariantes do mês, filiados cadastrados).
-* * Interface gráfica e comportamento responsivo.
+** Cadastro, busca, atualização e remoção de alunos, professores e entidades.
+** Emissão de carteiras de filiação.
+** Emissão de relatórios (ex.: aniversariantes do mês, filiados cadastrados).
+** Interface gráfica e comportamento responsivo.
 
 * Não serão testadas:
 

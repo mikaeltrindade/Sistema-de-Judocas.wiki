@@ -1,4 +1,4 @@
-**1. Identificação do Teste**
+# **1. Identificação do Teste**
 
 * ID do Teste: TS-FPJ-001
 * Título: Teste Completo do Sistema para a Federação Piauiense de Judô (FPIJ)
@@ -15,16 +15,16 @@ Verificar a funcionalidade, desempenho e conformidade do sistema **JitaKyoei** e
 
 **3. Escopo do Teste**
 
-* Funcionalidades abrangidas:
+**Funcionalidades abrangidas:**
 
-* * Cadastro, busca, atualização e remoção de alunos, professores e entidades.
-* * Emissão de carteiras de filiação.
-* * Emissão de relatórios (ex.: aniversariantes do mês, filiados cadastrados).
-* * Interface gráfica e comportamento responsivo.
+* Cadastro, busca, atualização e remoção de alunos, professores e entidades.
+* Emissão de carteiras de filiação.
+* Emissão de relatórios (ex.: aniversariantes do mês, filiados cadastrados).
+* Interface gráfica e comportamento responsivo.
 
-* Não serão testadas:
+**Não serão testadas:**
 
-* *Atualizações futuras ou integrações externas não descritas na documentação.
+* Atualizações futuras ou integrações externas não descritas na documentação.
 
 **4. Critérios de Aceitação**
 
@@ -34,4 +34,32 @@ O teste será considerado bem-sucedido se:
 2. O sistema respeitar fluxos alternativos e trate adequadamente entradas inválidas.
 3. A interface atenda aos requisitos de usabilidade e confiabilidade.
 
+
+**5. Pré-condições**
+
+1. O ambiente de teste está configurado com o sistema operacional Windows e o sistema "JitaKyoei" instalado.
+2. O banco de dados inicial foi populado com dados fictícios para simulação.
+3. As credenciais do secretário estão configuradas para autenticação no sistema.
+
+**6. Itens de Teste**
+
+Os itens de teste estão organizados com base nos casos de uso principais do sistema:
+
+
+**7. Fluxo do Teste**
+
+Cada item de teste será executado com os seguintes passos:
+
+1. Configuração inicial do sistema.
+2. Execução do fluxo principal (passos normais).
+3. Teste dos fluxos alternativos (dados inválidos, obrigatórios ausentes, etc.).
+4. Validação dos resultados esperados.
+5. Registro de resultados obtidos (sucesso/falha).
+
+**8. Ambiente de Teste**
+
+* Hardware: PC com 8GB de RAM, processador i5.
+* Software: Sistema operacional Windows 10, banco de dados embarcado configurado.
+* Rede: Local, sem dependências externas.
+* Ferramentas: Ferramenta de captura de logs e software para comparação de dados esperados/obtidos.
 

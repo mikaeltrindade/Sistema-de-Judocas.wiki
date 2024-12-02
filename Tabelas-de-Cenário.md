@@ -50,14 +50,9 @@ td
 	{font-weight:700;
 	text-align:center;
 	vertical-align:middle;
-	border:.5pt solid windowtext;}
-.xl66
-	{font-weight:700;
-	text-align:center;
-	vertical-align:middle;
 	border:.5pt solid windowtext;
 	white-space:normal;}
-.xl67
+.xl66
 	{vertical-align:middle;
 	border:.5pt solid windowtext;
 	white-space:normal;}
@@ -68,9 +63,8 @@ td
 <body link="#0563C1" vlink="#954F72">
 
 
-Caso   de Uso E1 - Adicionar Aluno
---
-Cenário | Fluxo   Principal | Fluxo   Alternativo 1 | Fluxo   Alternativo 2
+Cenário | Fluxo Principal | Fluxo   Alternativo 1 | Fluxo   Alternativo 2
+-- | -- | -- | --
 Cenário 1 | Cadastro   completo |   |  
 Cenário 2 | Cadastro   completo | Dados   inválidos fornecidos |  
 Cenário 3 | Cadastro   completo | Dados   obrigatórios ausentes |  

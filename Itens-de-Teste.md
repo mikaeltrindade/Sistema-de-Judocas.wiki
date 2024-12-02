@@ -48,17 +48,3 @@
 
 * Confirmar o processo de atualização de dados de entidades.
 * Testar a busca de entidades antes de realizar a atualização.
-
-**6.10 E10 - Emitir Relatórios**
-
-* Validar a geração de relatórios de alunos, professores e entidades.
-* Confirmar o formato de saída (PDF ou similar).
-
-**6.11 E11 - Emitir Carteira de Filiado**
-
-* Testar a emissão de carteiras durante o cadastro.
-* Validar a emissão de segunda via mediante justificativa (ex.: roubo, perda).
-
-**6.12 E12 - Lista de Aniversariantes do Mês**
-
-* Validar a emissão da lista de aniversariantes com base no mês atual ou em um mês específico.

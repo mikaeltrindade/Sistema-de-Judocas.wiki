@@ -37,12 +37,12 @@
 
 # Teste de Casos de Uso:
 
-* [E1 - Adicionar Aluno](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Tabelas-de-Cen%C3%A1rio#:~:text=Caso%20de%20Uso%20E1%20%2D%20Adicionar%20Aluno)
-* [E2 - Buscar Aluno](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Tabelas-de-Cen%C3%A1rio#:~:text=Caso%20de%20Uso%20E2%20%2D%20Buscar%20Aluno)
-* [E3 - Atualizar Aluno](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Tabelas-de-Cen%C3%A1rio#:~:text=Caso%20de%20Uso%20E3%20%2D%20Atualizar%20Aluno)
-* [E4 - Adicionar Professor](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Tabelas-de-Cen%C3%A1rio#:~:text=Caso%20de%20Uso%20E4%20%2D%20Adicionar%20Professor)
-* [E5 - Buscar Professor](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Tabelas-de-Cen%C3%A1rio#:~:text=Caso%20de%20Uso%20E5%20%2D%20Buscar%20Professor)
-* [E6 - Atualizar Professor](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Tabelas-de-Cen%C3%A1rio#:~:text=Caso%20de%20Uso%20E6%20%2D%20Atualizar%20Professor)
-* [E7 - Adicionar Entidade](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Tabelas-de-Cen%C3%A1rio#:~:text=Caso%20de%20Uso%20E7%20%2D%20Adicionar%20Entidade)
-* [E8 - Buscar Entidade](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Tabelas-de-Cen%C3%A1rio#:~:text=Caso%20de%20Uso%20E8%20%2D%20Buscar%20Entidade)
-* [E9 - Atualizar Entidade](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Tabelas-de-Cen%C3%A1rio#:~:text=Caso%20de%20Uso%20E9%20%2D%20Atualizar%20Entidade)
+* [E1 - Adicionar Aluno](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Teste-de-Casos-de-Uso#caso-de-uso-e1---adicionar-aluno)
+* [E2 - Buscar Aluno](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Teste-de-Casos-de-Uso#caso-de-uso-e2---buscar-aluno)
+* [E3 - Atualizar Aluno](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Teste-de-Casos-de-Uso#caso-de-uso-e3---atualizar-aluno)
+* [E4 - Adicionar Professor](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Teste-de-Casos-de-Uso#caso-de-uso-e4---adicionar-professor)
+* [E5 - Buscar Professor](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Teste-de-Casos-de-Uso#caso-de-uso-e5---buscar-professor)
+* [E6 - Atualizar Professor](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Teste-de-Casos-de-Uso#caso-de-uso-e6---atualizar-professor)
+* [E7 - Adicionar Entidade](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Teste-de-Casos-de-Uso#caso-de-uso-e7---adicionar-entidade)
+* [E8 - Buscar Entidade](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Teste-de-Casos-de-Uso#caso-de-uso-e8---buscar-entidade)
+* [E9 - Atualizar Entidade](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Teste-de-Casos-de-Uso#caso-de-uso-e9---atualizar-entidade)

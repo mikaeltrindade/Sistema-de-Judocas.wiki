@@ -422,7 +422,7 @@ Identificador   do Caso de Teste: | AdicionarAluno003
 -- | --
 Descrição: | Testar   o cadastro de aluno com dados obrigatórios ausentes.
 Pré-condições: | O   aluno não deve estar cadastrado no sistema.
-Ações do usuário: | 1.   Inserir apenas dados incompletos, como Nome sem CPF. /n    2. Clicar no botão "Confirmar cadastro".
+Ações do usuário: | 1.   Inserir apenas dados incompletos, como Nome sem CPF.     <br>2. Clicar no botão "Confirmar cadastro".
 Pós-condições: | O   sistema informa que os campos obrigatórios não foram preenchidos.
 Critérios de Sucesso: | O   sistema impede o cadastro.
 Solicita o preenchimento dos campos   obrigatórios.

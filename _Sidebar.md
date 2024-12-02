@@ -4,7 +4,7 @@
 * [Equipe](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Equipe)
 * [Disciplina](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Disciplina)
 
-# Documentações:
+# Documentação:
 
 01. [Introdução](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Introdu%C3%A7%C3%A3o)
 02. [Restrições](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Restri%C3%A7%C3%B5es)

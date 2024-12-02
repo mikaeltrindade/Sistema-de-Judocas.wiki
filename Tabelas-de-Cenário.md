@@ -246,8 +246,7 @@ Descrição: | Testar   o cadastro de aluno com todos os dados válidos.
 Pré-condições: | O   aluno não deve estar cadastrado no sistema.
 Ações do usuário: | 1.   Inserir os dados válidos: Nome, CPF, Endereço, Data de Nascimento.     <br> 2. Clicar no botão "Confirmar cadastro".
 Pós-condições: | A   filiação do aluno é confirmada e o número de filiado é gerado.
-Critérios de Sucesso: | O   sistema exibe mensagem de sucesso.
-Os dados são salvos corretamente no banco.
+Critérios de Sucesso: | O   sistema exibe mensagem de sucesso. <br> Os dados são salvos corretamente no banco.
 
 
 
@@ -335,8 +334,7 @@ Descrição: | Testar   o cadastro de aluno com dados inválidos.
 Pré-condições: | O   aluno não deve estar cadastrado no sistema.
 Ações do usuário: | 1.   Inserir dados inválidos, como um CPF incorreto.    <br> 2. Clicar no botão "Confirmar cadastro".
 Pós-condições: | O   sistema exibe um alerta sobre o erro e solicita a correção dos dados.
-Critérios de Sucesso: | O   sistema impede o cadastro.
-Uma mensagem de erro apropriada é exibida.
+Critérios de Sucesso: | O   sistema impede o cadastro. <br> Uma mensagem de erro apropriada é exibida.
 
 
 
@@ -424,8 +422,7 @@ Descrição: | Testar   o cadastro de aluno com dados obrigatórios ausentes.
 Pré-condições: | O   aluno não deve estar cadastrado no sistema.
 Ações do usuário: | 1.   Inserir apenas dados incompletos, como Nome sem CPF.     <br>2. Clicar no botão "Confirmar cadastro".
 Pós-condições: | O   sistema informa que os campos obrigatórios não foram preenchidos.
-Critérios de Sucesso: | O   sistema impede o cadastro.
-Solicita o preenchimento dos campos   obrigatórios.
+Critérios de Sucesso: | O   sistema impede o cadastro. <br> Solicita o preenchimento dos campos   obrigatórios.
 
 
 

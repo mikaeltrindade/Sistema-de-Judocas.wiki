@@ -1727,7 +1727,7 @@ td
 	border:.5pt solid windowtext;
 	white-space:normal;}
 -->
-</style>
+
 </head>
 
 <body link="#0563C1" vlink="#954F72">

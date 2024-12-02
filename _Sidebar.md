@@ -35,7 +35,9 @@
 09. [Riscos e Dependências](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Riscos-e-Depend%C3%AAncias)
 10. [Critérios de Saída](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Crit%C3%A9rios-de-Sa%C3%ADda)
 
-# Teste de Casos de Uso:
+# Testes:
+
+### **Teste de Casos de Uso**
 
 * [E1 - Adicionar Aluno](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Teste-de-Casos-de-Uso#caso-de-uso-e1---adicionar-aluno)
 * [E2 - Buscar Aluno](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Teste-de-Casos-de-Uso#caso-de-uso-e2---buscar-aluno)

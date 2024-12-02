@@ -240,7 +240,7 @@ td
 <body link="#0563C1" vlink="#954F72">
 
 
-Identificador   do Caso de Teste: | AdicionarAluno001
+Identificador   do Caso de Teste: | AdicionarAluno01
 -- | --
 Descrição: | Testar   o cadastro de aluno com todos os dados válidos.
 Pré-condições: | O   aluno não deve estar cadastrado no sistema.
@@ -328,7 +328,7 @@ td
 <body link="#0563C1" vlink="#954F72">
 
 
-Identificador   do Caso de Teste: | AdicionarAluno002
+Identificador   do Caso de Teste: | AdicionarAluno02
 -- | --
 Descrição: | Testar   o cadastro de aluno com dados inválidos.
 Pré-condições: | O   aluno não deve estar cadastrado no sistema.
@@ -416,7 +416,7 @@ td
 <body link="#0563C1" vlink="#954F72">
 
 
-Identificador   do Caso de Teste: | AdicionarAluno003
+Identificador   do Caso de Teste: | AdicionarAluno03
 -- | --
 Descrição: | Testar   o cadastro de aluno com dados obrigatórios ausentes.
 Pré-condições: | O   aluno não deve estar cadastrado no sistema.

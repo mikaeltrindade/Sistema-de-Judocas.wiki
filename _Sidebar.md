@@ -38,4 +38,4 @@
 
 # Teste de Casos de Uso:
 
-* [Tabelas de Cenário](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Diagrama-de-Dom%C3%ADnio)
+* [Tabelas de Cenário](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Tabelas-de-Cen%C3%A1rio)

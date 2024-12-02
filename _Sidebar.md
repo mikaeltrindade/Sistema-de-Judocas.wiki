@@ -37,3 +37,5 @@
 10. [Critérios de Saída](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Crit%C3%A9rios-de-Sa%C3%ADda)
 
 # Teste de Casos de Uso:
+
+* [Tabelas de Cenário](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Diagrama-de-Dom%C3%ADnio)

@@ -22,19 +22,6 @@
 
 * [Formulário de Casos de Uso](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Formul%C3%A1rio-de-Casos-de-Uso)
 
-# Teste de Sistema (Especificação):
-
-01. [Identificação do Teste](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Identifica%C3%A7%C3%A3o-do-Teste)
-02. [Objetivo do Teste](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Objetivo-do-Teste)
-03. [Escopo do Teste](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Escopo-do-Teste)
-04. [Critérios de Aceitação](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Crit%C3%A9rios-de-Aceita%C3%A7%C3%A3o)
-05. [Pré-condições](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Pr%C3%A9%E2%80%90condi%C3%A7%C3%B5es)
-06. [Itens de Teste](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Itens-de-Teste)
-07. [Fluxo do Teste](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Fluxo-do-Teste)
-08. [Ambiente de Teste](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Ambiente-de-Teste)
-09. [Riscos e Dependências](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Riscos-e-Depend%C3%AAncias)
-10. [Critérios de Saída](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Crit%C3%A9rios-de-Sa%C3%ADda)
-
 # Testes:
 
 ### **Teste de Sistema (Especificação)**

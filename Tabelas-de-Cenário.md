@@ -168,6 +168,275 @@ Pós-condição | Aluno cadastrado,   carteira emitida. | Mensagem de erro   exi
 
 
 
+### **Casos de Teste**
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/lucas/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/lucas/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+
+<!--table
+	{mso-displayed-decimal-separator:"\,";
+	mso-displayed-thousand-separator:"\.";}
+@page
+	{margin:.79in .51in .79in .51in;
+	mso-header-margin:.31in;
+	mso-footer-margin:.31in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{font-weight:700;
+	text-align:center;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	white-space:normal;}
+.xl66
+	{vertical-align:middle;
+	border:.5pt solid windowtext;
+	white-space:normal;}
+.xl67
+	{font-weight:700;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	white-space:normal;}
+-->
+
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+Identificador   do Caso de Teste: | AdicionarAluno001
+-- | --
+Descrição: | Testar   o cadastro de aluno com todos os dados válidos.
+Pré-condições: | O   aluno não deve estar cadastrado no sistema.
+Ações do usuário: | 1.   Inserir os dados válidos: Nome, CPF, Endereço, Data de Nascimento.     2. Clicar no botão "Confirmar cadastro".
+Pós-condições: | A   filiação do aluno é confirmada e o número de filiado é gerado.
+Critérios de Sucesso: | O   sistema exibe mensagem de sucesso.
+Os dados são salvos corretamente no banco.
+
+
+
+</body>
+
+</html>
+
+
+
+
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/lucas/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/lucas/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+
+<!--table
+	{mso-displayed-decimal-separator:"\,";
+	mso-displayed-thousand-separator:"\.";}
+@page
+	{margin:.79in .51in .79in .51in;
+	mso-header-margin:.31in;
+	mso-footer-margin:.31in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{font-weight:700;
+	text-align:center;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	white-space:normal;}
+.xl66
+	{vertical-align:middle;
+	border:.5pt solid windowtext;
+	white-space:normal;}
+.xl67
+	{font-weight:700;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	white-space:normal;}
+-->
+
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+Identificador   do Caso de Teste: | AdicionarAluno002
+-- | --
+Descrição: | Testar   o cadastro de aluno com dados inválidos.
+Pré-condições: | O   aluno não deve estar cadastrado no sistema.
+Ações do usuário: | 1.   Inserir dados inválidos, como um CPF incorreto.     2. Clicar no botão "Confirmar cadastro".
+Pós-condições: | O   sistema exibe um alerta sobre o erro e solicita a correção dos dados.
+Critérios de Sucesso: | O   sistema impede o cadastro.
+Uma mensagem de erro apropriada é exibida.
+
+
+
+</body>
+
+</html>
+
+
+
+
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/lucas/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/lucas/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+
+<!--table
+	{mso-displayed-decimal-separator:"\,";
+	mso-displayed-thousand-separator:"\.";}
+@page
+	{margin:.79in .51in .79in .51in;
+	mso-header-margin:.31in;
+	mso-footer-margin:.31in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{font-weight:700;
+	text-align:center;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	white-space:normal;}
+.xl66
+	{vertical-align:middle;
+	border:.5pt solid windowtext;
+	white-space:normal;}
+.xl67
+	{font-weight:700;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	white-space:normal;}
+-->
+
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+Identificador   do Caso de Teste: | AdicionarAluno003
+-- | --
+Descrição: | Testar   o cadastro de aluno com dados obrigatórios ausentes.
+Pré-condições: | O   aluno não deve estar cadastrado no sistema.
+Ações do usuário: | 1.   Inserir apenas dados incompletos, como Nome sem CPF.     2. Clicar no botão "Confirmar cadastro".
+Pós-condições: | O   sistema informa que os campos obrigatórios não foram preenchidos.
+Critérios de Sucesso: | O   sistema impede o cadastro.
+Solicita o preenchimento dos campos   obrigatórios.
+
+
+
+</body>
+
+</html>
+
+
+
+
+
 ## **Caso de Uso E2 - Buscar Aluno**
 
 ### **Tabela de Cenários**

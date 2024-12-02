@@ -15,7 +15,7 @@
 # Diagramas:
 
 * [Diagrama de Casos de Uso](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Diagrama-de-Casos-de-Uso)
-** Lucas
+* * Luicas
 * [Diagrama de Classes](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Diagrama-de-Classes)
 * [Diagrama de Domínio](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Diagrama-de-Dom%C3%ADnio)
 

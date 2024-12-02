@@ -24,7 +24,7 @@
 
 # Testes:
 
-[Especificação Teste de Sistema](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Especifica%C3%A7%C3%A3o-de-Teste-de-Sistema)
+[Especificação de Teste de Sistema](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Especifica%C3%A7%C3%A3o-de-Teste-de-Sistema)
 
 1. [Identificação do Teste](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Especifica%C3%A7%C3%A3o-de-Teste-de-Sistema#1-identifica%C3%A7%C3%A3o-do-teste)
 1. [Objetivo do Teste](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Especifica%C3%A7%C3%A3o-de-Teste-de-Sistema#2-objetivo-do-teste)

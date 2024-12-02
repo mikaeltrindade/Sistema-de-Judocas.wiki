@@ -1,3 +1,5 @@
+**2. Objetivo do Teste**
+
 Verificar a funcionalidade, desempenho e conformidade do sistema **JitaKyoei** em relação aos **requisitos funcionais** e **não funcionais**, assegurando que:
 
 * O sistema realiza corretamente os cadastros, buscas, atualizações e exclusões de dados (alunos, professores e entidades).

@@ -339,7 +339,7 @@ Pós-condição | Dados   do aluno exibidos. | "Nenhum   aluno encontrado." exib
 
 
 
-**Caso de Uso E3 - Atualizar Aluno**
+## **Caso de Uso E3 - Atualizar Aluno**
 
 **Tabela de Cenários**
 
@@ -512,7 +512,7 @@ Pós-condição | Dados   atualizados com sucesso. | Mensagem   de erro exibida.
 
 
 
-**Caso de Uso E4 - Adicionar Professor**
+## **Caso de Uso E4 - Adicionar Professor**
 
 **Tabela de Cenários**
 
@@ -686,7 +686,7 @@ Pós-condição | Professor   cadastrado com sucesso. | Professor   cadastrado s
 
 
 
-**Caso de Uso E5 - Buscar Professor**
+## **Caso de Uso E5 - Buscar Professor**
 
 **Tabela de Cenários**
 
@@ -857,7 +857,7 @@ Pós-condição | Dados   do professor exibidos. | "Nenhum   professor encontrad
 
 
 
-**Caso de Uso E6 - Atualizar Professor**
+## **Caso de Uso E6 - Atualizar Professor**
 
 **Tabela de Cenários**
 
@@ -1030,7 +1030,7 @@ Pós-condição | Dados   atualizados com sucesso. | Mensagem   de erro exibida.
 
 
 
-**Caso de Uso E7 - Adicionar Entidade**
+## **Caso de Uso E7 - Adicionar Entidade**
 
 **Tabela de Cenários**
 
@@ -1203,7 +1203,7 @@ Pós-condição | Entidade   cadastrada com sucesso. | Mensagem   de erro exibid
 
 
 
-**Caso de Uso E8 - Buscar Entidade**
+## **Caso de Uso E8 - Buscar Entidade**
 
 **Tabela de Cenários**
 
@@ -1373,7 +1373,7 @@ Pós-condição | Dados   da entidade exibidos. | Lista   de entidades exibida. 
 
 
 
-**Caso de Uso E9 - Atualizar Entidade**
+## **Caso de Uso E9 - Atualizar Entidade**
 
 **Tabela de Cenários**
 

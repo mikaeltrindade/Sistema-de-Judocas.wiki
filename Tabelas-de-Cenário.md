@@ -244,7 +244,7 @@ Identificador   do Caso de Teste: | AdicionarAluno001
 -- | --
 Descrição: | Testar   o cadastro de aluno com todos os dados válidos.
 Pré-condições: | O   aluno não deve estar cadastrado no sistema.
-Ações do usuário: | 1.   Inserir os dados válidos: Nome, CPF, Endereço, Data de Nascimento.     2. Clicar no botão "Confirmar cadastro".
+Ações do usuário: | 1.   Inserir os dados válidos: Nome, CPF, Endereço, Data de Nascimento.     <br> 2. Clicar no botão "Confirmar cadastro".
 Pós-condições: | A   filiação do aluno é confirmada e o número de filiado é gerado.
 Critérios de Sucesso: | O   sistema exibe mensagem de sucesso.
 Os dados são salvos corretamente no banco.
@@ -333,7 +333,7 @@ Identificador   do Caso de Teste: | AdicionarAluno002
 -- | --
 Descrição: | Testar   o cadastro de aluno com dados inválidos.
 Pré-condições: | O   aluno não deve estar cadastrado no sistema.
-Ações do usuário: | 1.   Inserir dados inválidos, como um CPF incorreto.     2. Clicar no botão "Confirmar cadastro".
+Ações do usuário: | 1.   Inserir dados inválidos, como um CPF incorreto.    <br> 2. Clicar no botão "Confirmar cadastro".
 Pós-condições: | O   sistema exibe um alerta sobre o erro e solicita a correção dos dados.
 Critérios de Sucesso: | O   sistema impede o cadastro.
 Uma mensagem de erro apropriada é exibida.

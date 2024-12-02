@@ -35,7 +35,7 @@
 1. [Fluxo do Teste](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Especifica%C3%A7%C3%A3o-de-Teste-de-Sistema#7-fluxo-do-teste)
 1. [Ambiente de Teste](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Especifica%C3%A7%C3%A3o-de-Teste-de-Sistema#8-ambiente-de-teste)
 1. [Riscos e Dependências](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Especifica%C3%A7%C3%A3o-de-Teste-de-Sistema#9-riscos-e-depend%C3%AAncias)
-1. [Critérios de Saída](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Especifica%C3%A7%C3%A3o-de-Teste-de-Sistema#10-crit%C3%A9rios-de-sa%C3%ADdahttps://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Especifica%C3%A7%C3%A3o-de-Teste-de-Sistema#10-crit%C3%A9rios-de-sa%C3%ADda)
+1. [Critérios de Saída](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Especifica%C3%A7%C3%A3o-de-Teste-de-Sistema#10-crit%C3%A9rios-de-sa%C3%ADda)
 
 ### **Teste de Casos de Uso**
 

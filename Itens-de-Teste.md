@@ -1,6 +1,6 @@
 **6. Itens de Teste**
 
-**6.1. E1 - Adicionar Aluno**
+**6.1 E1 - Adicionar Aluno**
 
 * Verificar o fluxo principal de cadastro de aluno.
 * Testar o fluxo alternativo para dados inválidos e obrigatórios ausentes.

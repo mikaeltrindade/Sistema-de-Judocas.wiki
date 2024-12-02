@@ -34,3 +34,5 @@
 08. [Ambiente de Teste](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Ambiente-de-Teste)
 09. [Riscos e Dependências](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Riscos-e-Depend%C3%AAncias)
 10. [Critérios de Saída](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Crit%C3%A9rios-de-Sa%C3%ADda)
+
+# Teste de Casos de Uso:

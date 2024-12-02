@@ -1110,7 +1110,7 @@ td
 	border:.5pt solid windowtext;
 	white-space:normal;}
 -->
-<
+
 </head>
 
 <body link="#0563C1" vlink="#954F72">
@@ -1208,7 +1208,7 @@ Identificador   do Caso de Teste: | AtualizarAluno03
 -- | --
 Descrição: | Testar   a atualização de dados quando o aluno não é encontrado.
 Pré-condições: | O   número de registro fornecido não existe no sistema.
-Ações do usuário: | 1.   Inserir um número de registro inexistente. <br>  2. Clicar no botão "Buscar".
+Ações do usuário: | 1.   Inserir um número de registro inexistente. <br>2. Clicar no botão "Buscar".
 Pós-condições: | O   sistema exibe mensagem de erro informando que o aluno não foi encontrado.
 Critérios de Sucesso: | O   sistema impede a atualização e informa que o aluno não está cadastrado.
 

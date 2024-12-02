@@ -72,7 +72,7 @@ td
 
 Cenário | Fluxo Principal | Fluxo   Alternativo
 -- | -- | --
-Cenário 01 | Fluxo   principal | -
+Cenário 01 | Fluxo   principal |  
 Cenário 02 | Fluxo   principal | Fluxo   alternativo 6.a
 Cenário 03 | Fluxo   principal | Fluxo   alternativo 6.b
 

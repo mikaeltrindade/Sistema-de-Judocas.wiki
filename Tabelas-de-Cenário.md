@@ -1,4 +1,4 @@
-**Caso de Uso E1 - Adicionar Aluno**
+## **Caso de Uso E1 - Adicionar Aluno**
 
 **Tabela de Cenários**
 
@@ -168,7 +168,7 @@ Pós-condição | Aluno cadastrado,   carteira emitida. | Mensagem de erro   exi
 
 
 
-**Caso de Uso E2 - Buscar Aluno**
+## **Caso de Uso E2 - Buscar Aluno**
 
 **Tabela de Cenários**
 

@@ -46,18 +46,18 @@ td
 	mso-protection:locked visible;
 	white-space:nowrap;
 	mso-rotate:0;}
-.xl63
+.xl65
 	{font-weight:700;
 	text-align:center;
 	vertical-align:middle;
 	border:.5pt solid windowtext;}
-.xl64
+.xl66
 	{font-weight:700;
 	text-align:center;
 	vertical-align:middle;
 	border:.5pt solid windowtext;
 	white-space:normal;}
-.xl65
+.xl67
 	{vertical-align:middle;
 	border:.5pt solid windowtext;
 	white-space:normal;}

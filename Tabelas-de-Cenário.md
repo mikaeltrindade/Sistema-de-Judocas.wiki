@@ -1,5 +1,7 @@
 **Caso de Uso E1 - Adicionar Aluno**
 
+**Tabela de Cenários**
+
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
@@ -167,6 +169,8 @@ Pós-condição | Aluno cadastrado,   carteira emitida. | Mensagem de erro   exi
 
 
 **Caso de Uso E2 - Buscar Aluno**
+
+**Tabela de Cenários**
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
@@ -336,6 +340,8 @@ Pós-condição | Dados   do aluno exibidos. | "Nenhum   aluno encontrado." exib
 
 
 **Caso de Uso E3 - Atualizar Aluno**
+
+**Tabela de Cenários**
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
@@ -507,6 +513,8 @@ Pós-condição | Dados   atualizados com sucesso. | Mensagem   de erro exibida.
 
 
 **Caso de Uso E4 - Adicionar Professor**
+
+**Tabela de Cenários**
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
@@ -680,6 +688,8 @@ Pós-condição | Professor   cadastrado com sucesso. | Professor   cadastrado s
 
 **Caso de Uso E5 - Buscar Professor**
 
+**Tabela de Cenários**
+
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
@@ -848,6 +858,8 @@ Pós-condição | Dados   do professor exibidos. | "Nenhum   professor encontrad
 
 
 **Caso de Uso E6 - Atualizar Professor**
+
+**Tabela de Cenários**
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
@@ -1020,6 +1032,8 @@ Pós-condição | Dados   atualizados com sucesso. | Mensagem   de erro exibida.
 
 **Caso de Uso E7 - Adicionar Entidade**
 
+**Tabela de Cenários**
+
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
@@ -1191,6 +1205,8 @@ Pós-condição | Entidade   cadastrada com sucesso. | Mensagem   de erro exibid
 
 **Caso de Uso E8 - Buscar Entidade**
 
+**Tabela de Cenários**
+
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
@@ -1358,6 +1374,8 @@ Pós-condição | Dados   da entidade exibidos. | Lista   de entidades exibida. 
 
 
 **Caso de Uso E9 - Atualizar Entidade**
+
+**Tabela de Cenários**
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"

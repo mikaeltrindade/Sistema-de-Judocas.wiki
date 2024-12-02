@@ -2010,6 +2010,182 @@ Pós-condição | Dados   do professor exibidos. | "Nenhum   professor encontrad
 
 
 
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/lucas/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/lucas/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+
+<!--table
+	{mso-displayed-decimal-separator:"\,";
+	mso-displayed-thousand-separator:"\.";}
+@page
+	{margin:.79in .51in .79in .51in;
+	mso-header-margin:.31in;
+	mso-footer-margin:.31in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{font-weight:700;
+	text-align:center;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	white-space:normal;}
+.xl66
+	{vertical-align:middle;
+	border:.5pt solid windowtext;
+	white-space:normal;}
+.xl67
+	{font-weight:700;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	white-space:normal;}
+-->
+
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+Identificador   do Caso de Teste: | BuscarProfessor01
+-- | --
+Descrição: | Testar   a busca de professor por número de registro válido.
+Pré-condições: | O   professor deve estar cadastrado no sistema.
+Ações do usuário: | 1.   Inserir o número de registro do professor. <br>2. Clicar no botão   "Buscar".
+Pós-condições: | Os   dados do professor são exibidos corretamente.
+Critérios de Sucesso: | O   sistema exibe os dados completos do professor.
+
+
+
+</body>
+
+</html>
+
+
+
+
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/lucas/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/lucas/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+
+<!--table
+	{mso-displayed-decimal-separator:"\,";
+	mso-displayed-thousand-separator:"\.";}
+@page
+	{margin:.79in .51in .79in .51in;
+	mso-header-margin:.31in;
+	mso-footer-margin:.31in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{font-weight:700;
+	text-align:center;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	white-space:normal;}
+.xl66
+	{vertical-align:middle;
+	border:.5pt solid windowtext;
+	white-space:normal;}
+.xl67
+	{font-weight:700;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	white-space:normal;}
+-->
+
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+Identificador   do Caso de Teste: | BuscarProfessor02
+-- | --
+Descrição: | Testar   a busca de professor com nome parcial fornecido.
+Pré-condições: | O   professor deve estar cadastrado no sistema.
+Ações do usuário: | 1.   Inserir o nome parcial do professor. <br> 2. Clicar no botão   "Buscar".
+Pós-condições: | Uma   lista de professores com nomes correspondentes ao filtro é exibida.
+Critérios de Sucesso: | O   sistema exibe uma lista de professores filtrada corretamente.
+
+
+
+</body>
+
+</html>
+
+
+
+
+
 ## **Caso de Uso E6 - Atualizar Professor**
 
 ### **Tabela de Cenários**

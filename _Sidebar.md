@@ -15,11 +15,10 @@
 # Diagramas:
 
 * [Diagrama de Casos de Uso](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Diagrama-de-Casos-de-Uso)
-* * [Formulário de Casos de Uso](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Formul%C3%A1rio-de-Casos-de-Uso)
 * [Diagrama de Classes](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Diagrama-de-Classes)
 * [Diagrama de Domínio](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Diagrama-de-Dom%C3%ADnio)
 
-# Formulário de Casos de Uso:
+# Formulário:
 
 * [Formulário de Casos de Uso](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Formul%C3%A1rio-de-Casos-de-Uso)
 

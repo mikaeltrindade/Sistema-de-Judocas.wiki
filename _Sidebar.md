@@ -37,6 +37,8 @@
 
 # Testes:
 
+### **Teste de Sistema (Especificação)**
+
 ### **Teste de Casos de Uso**
 
 * [E1 - Adicionar Aluno](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Teste-de-Casos-de-Uso#caso-de-uso-e1---adicionar-aluno)

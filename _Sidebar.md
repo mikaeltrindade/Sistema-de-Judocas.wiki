@@ -22,7 +22,7 @@
 
 * [Formulário de Casos de Uso](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Formul%C3%A1rio-de-Casos-de-Uso)
 
-# Especificação de Teste de Sistema:
+# Teste de Sistema (Especificação):
 
 01. [Identificação do Teste](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Identifica%C3%A7%C3%A3o-do-Teste)
 02. [Objetivo do Teste](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Objetivo-do-Teste)

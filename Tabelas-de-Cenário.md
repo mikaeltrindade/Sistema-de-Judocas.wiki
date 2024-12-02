@@ -86,7 +86,7 @@ Cenário 03 | Fluxo   principal | Fluxo   alternativo 6.b
 
 
 
-
+**Tabela de Decisão**
 
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"

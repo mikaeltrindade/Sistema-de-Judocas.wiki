@@ -37,5 +37,12 @@
 
 # Teste de Casos de Uso:
 
-* [Tabelas de Cenário](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Tabelas-de-Cen%C3%A1rio)
-* [Tabelas de Decisão](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Tabelas-de-Decis%C3%A3o)
+* [E1 - Adicionar Aluno](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Tabelas-de-Cen%C3%A1rio#:~:text=Caso%20de%20Uso%20E1%20%2D%20Adicionar%20Aluno)
+* [E2 - Buscar Aluno](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Tabelas-de-Decis%C3%A3o)
+* [E3 - Atualizar Aluno](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Tabelas-de-Decis%C3%A3o)
+* [E4 - Adicionar Professor](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Tabelas-de-Decis%C3%A3o)
+* [E5 - Buscar Professor](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Tabelas-de-Decis%C3%A3o)
+* [E6 - Atualizar Professor](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Tabelas-de-Decis%C3%A3o)
+* [E7 - Adicionar Entidade](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Tabelas-de-Decis%C3%A3o)
+* [E8 - Buscar Entidade](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Tabelas-de-Decis%C3%A3o)
+* [E9 - Atualizar Entidade](https://github.com/mikaeltrindade/Sistema-de-Judocas/wiki/Tabelas-de-Decis%C3%A3o)

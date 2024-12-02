@@ -956,6 +956,8 @@ Pós-condição | Dados   atualizados com sucesso. | Mensagem   de erro exibida.
 
 
 
+### **Casos de Teste**
+
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
@@ -1030,9 +1032,7 @@ Identificador   do Caso de Teste: | AtualizarAluno01
 -- | --
 Descrição: | Testar   a atualização de dados do aluno com todos os campos válidos.
 Pré-condições: | O   aluno deve estar cadastrado no sistema.
-Ações do usuário: | 1.   Buscar o aluno pelo número de registro.<br>
-2. Inserir novos dados válidos.<br>
-3. Clicar no botão "Salvar   alterações".
+Ações do usuário: | 1.   Buscar o aluno pelo número de registro. <br> 2. Inserir novos dados   válidos. <br> 3. Clicar no botão "Salvar alterações".
 Pós-condições: | Os   dados do aluno são atualizados corretamente.
 Critérios de Sucesso: | O   sistema exibe mensagem de sucesso e armazena os novos dados no banco.
 
@@ -1042,6 +1042,269 @@ Critérios de Sucesso: | O   sistema exibe mensagem de sucesso e armazena os nov
 
 </html>
 
+
+
+
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/lucas/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/lucas/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+
+<!--table
+	{mso-displayed-decimal-separator:"\,";
+	mso-displayed-thousand-separator:"\.";}
+@page
+	{margin:.79in .51in .79in .51in;
+	mso-header-margin:.31in;
+	mso-footer-margin:.31in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{font-weight:700;
+	text-align:center;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	white-space:normal;}
+.xl66
+	{vertical-align:middle;
+	border:.5pt solid windowtext;
+	white-space:normal;}
+.xl67
+	{font-weight:700;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	white-space:normal;}
+-->
+<
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+Identificador   do Caso de Teste: | AtualizarAluno02
+-- | --
+Descrição: | Testar   a atualização de dados com informações inválidas.
+Pré-condições: | O   aluno deve estar cadastrado no sistema.
+Ações do usuário: | 1.   Buscar o aluno pelo número de registro. <br> 2. Inserir dados   inválidos, como um CPF incorreto. <br> 3. Clicar no botão "Salvar   alterações".
+Pós-condições: | O   sistema exibe mensagem de erro e impede a atualização.
+Critérios de Sucesso: | O   sistema bloqueia a atualização e exibe mensagem explicativa.
+
+
+
+</body>
+
+</html>
+
+
+
+
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/lucas/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/lucas/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+
+<!--table
+	{mso-displayed-decimal-separator:"\,";
+	mso-displayed-thousand-separator:"\.";}
+@page
+	{margin:.79in .51in .79in .51in;
+	mso-header-margin:.31in;
+	mso-footer-margin:.31in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{font-weight:700;
+	text-align:center;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	white-space:normal;}
+.xl66
+	{vertical-align:middle;
+	border:.5pt solid windowtext;
+	white-space:normal;}
+.xl67
+	{font-weight:700;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	white-space:normal;}
+-->
+
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+Identificador   do Caso de Teste: | AtualizarAluno03
+-- | --
+Descrição: | Testar   a atualização de dados quando o aluno não é encontrado.
+Pré-condições: | O   número de registro fornecido não existe no sistema.
+Ações do usuário: | 1.   Inserir um número de registro inexistente. <br>  2. Clicar no botão "Buscar".
+Pós-condições: | O   sistema exibe mensagem de erro informando que o aluno não foi encontrado.
+Critérios de Sucesso: | O   sistema impede a atualização e informa que o aluno não está cadastrado.
+
+
+
+</body>
+
+</html>
+
+
+
+
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/lucas/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/lucas/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+
+<!--table
+	{mso-displayed-decimal-separator:"\,";
+	mso-displayed-thousand-separator:"\.";}
+@page
+	{margin:.79in .51in .79in .51in;
+	mso-header-margin:.31in;
+	mso-footer-margin:.31in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{font-weight:700;
+	text-align:center;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	white-space:normal;}
+.xl66
+	{vertical-align:middle;
+	border:.5pt solid windowtext;
+	white-space:normal;}
+.xl67
+	{font-weight:700;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	white-space:normal;}
+-->
+
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+Identificador   do Caso de Teste: | AtualizarAluno04
+-- | --
+Descrição: | Testar   a atualização de dados com falha no banco de dados.
+Pré-condições: | O   sistema deve estar com problemas de conexão ao banco de dados.
+Ações do usuário: | 1.   Buscar o aluno pelo número de registro. <br> 2. Inserir novos dados   válidos. <br> 3. Clicar no botão "Salvar alterações".
+Pós-condições: | O   sistema exibe mensagem de erro informando que a operação não pôde ser   concluída devido a falha no banco.
+Critérios de Sucesso: | O   sistema não permite salvar os dados e exibe mensagem clara sobre o problema.
+
+
+
+</body>
+
+</html>
 
 
 

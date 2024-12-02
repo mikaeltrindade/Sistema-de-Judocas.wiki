@@ -1,6 +1,6 @@
 ## **Caso de Uso E1 - Adicionar Aluno**
 
-**Tabela de Cenários**
+### **Tabela de Cenários**
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"

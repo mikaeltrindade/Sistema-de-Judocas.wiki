@@ -3674,3 +3674,357 @@ Pós-condição | Dados   atualizados com sucesso. | Mensagem   de erro exibida.
 </body>
 
 </html>
+
+
+
+
+
+### **Casos de Teste**
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/lucas/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/lucas/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+
+<!--table
+	{mso-displayed-decimal-separator:"\,";
+	mso-displayed-thousand-separator:"\.";}
+@page
+	{margin:.79in .51in .79in .51in;
+	mso-header-margin:.31in;
+	mso-footer-margin:.31in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{font-weight:700;
+	text-align:center;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	white-space:normal;}
+.xl66
+	{vertical-align:middle;
+	border:.5pt solid windowtext;
+	white-space:normal;}
+.xl67
+	{font-weight:700;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	white-space:normal;}
+-->
+
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+Identificador   do Caso de Teste: | AtualizarEntidade01
+-- | --
+Descrição: | Testar   a atualização de dados da entidade com todos os campos válidos.
+Pré-condições: | A   entidade deve estar cadastrada no sistema.
+Ações do usuário: | 1.   Buscar a entidade pelo nome ou CNPJ. <br>2. Inserir os novos dados   válidos. <br>3. Clicar no botão "Salvar alterações".
+Pós-condições: | Os   dados da entidade são atualizados corretamente no sistema.
+Critérios de Sucesso: | O   sistema exibe mensagem de sucesso e armazena os novos dados no banco.
+
+
+
+</body>
+
+</html>
+
+
+
+
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/lucas/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/lucas/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+
+<!--table
+	{mso-displayed-decimal-separator:"\,";
+	mso-displayed-thousand-separator:"\.";}
+@page
+	{margin:.79in .51in .79in .51in;
+	mso-header-margin:.31in;
+	mso-footer-margin:.31in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{font-weight:700;
+	text-align:center;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	white-space:normal;}
+.xl66
+	{vertical-align:middle;
+	border:.5pt solid windowtext;
+	white-space:normal;}
+.xl67
+	{font-weight:700;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	white-space:normal;}
+-->
+
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+Identificador   do Caso de Teste: | AtualizarEntidade02
+-- | --
+Descrição: | Testar   a atualização de dados da entidade com informações inválidas.
+Pré-condições: | A   entidade deve estar cadastrada no sistema.
+Ações do usuário: | 1.   Buscar a entidade pelo nome ou CNPJ. <br>2. Inserir dados inválidos,   como um endereço incompleto ou telefone inválido. <br>3. Clicar no   botão "Salvar alterações".
+Pós-condições: | O   sistema exibe mensagem de erro e impede a atualização.
+Critérios de Sucesso: | O   sistema bloqueia a atualização e exibe mensagem explicativa.
+
+
+
+</body>
+
+</html>
+
+
+
+
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/lucas/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/lucas/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+
+<!--table
+	{mso-displayed-decimal-separator:"\,";
+	mso-displayed-thousand-separator:"\.";}
+@page
+	{margin:.79in .51in .79in .51in;
+	mso-header-margin:.31in;
+	mso-footer-margin:.31in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{font-weight:700;
+	text-align:center;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	white-space:normal;}
+.xl66
+	{vertical-align:middle;
+	border:.5pt solid windowtext;
+	white-space:normal;}
+.xl67
+	{font-weight:700;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	white-space:normal;}
+-->
+
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+Identificador   do Caso de Teste: | AtualizarEntidade03
+-- | --
+Descrição: | Testar   a atualização de dados quando a entidade não é encontrada.
+Pré-condições: | O   nome ou CNPJ fornecido não existe no sistema.
+Ações do usuário: | 1.   Inserir um nome ou CNPJ inexistente. <br>2. Clicar no botão   "Buscar".
+Pós-condições: | O   sistema exibe mensagem de erro informando que a entidade não foi encontrada.
+Critérios de Sucesso: | O   sistema impede a atualização e informa que a entidade não está cadastrada.
+
+
+
+</body>
+
+</html>
+
+
+
+
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/lucas/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/lucas/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+
+<!--table
+	{mso-displayed-decimal-separator:"\,";
+	mso-displayed-thousand-separator:"\.";}
+@page
+	{margin:.79in .51in .79in .51in;
+	mso-header-margin:.31in;
+	mso-footer-margin:.31in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{font-weight:700;
+	text-align:center;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	white-space:normal;}
+.xl66
+	{vertical-align:middle;
+	border:.5pt solid windowtext;
+	white-space:normal;}
+.xl67
+	{font-weight:700;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	white-space:normal;}
+-->
+
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+Identificador   do Caso de Teste: | AtualizarEntidade04
+-- | --
+Descrição: | Testar   a atualização de dados com falha no banco de dados.
+Pré-condições: | O   sistema deve estar com problemas de conexão ao banco de dados.
+Ações do usuário: | 1.   Buscar a entidade pelo nome ou CNPJ. <br>2. Inserir os novos dados   válidos. <br>3. Clicar no botão "Salvar alterações".
+Pós-condições: | O   sistema exibe mensagem de erro informando que a operação não pôde ser   concluída devido a falha no banco.
+Critérios de Sucesso: | O   sistema não permite salvar os dados e exibe mensagem clara sobre o problema.
+
+
+
+</body>
+
+</html>

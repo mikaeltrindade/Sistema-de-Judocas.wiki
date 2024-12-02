@@ -2,8 +2,8 @@
 
 Cada item de teste será executado com os seguintes passos:
 
-Configuração inicial do sistema.
-Execução do fluxo principal (passos normais).
-Teste dos fluxos alternativos (dados inválidos, obrigatórios ausentes, etc.).
-Validação dos resultados esperados.
-Registro de resultados obtidos (sucesso/falha).
+1. Configuração inicial do sistema.
+2. Execução do fluxo principal (passos normais).
+3. Teste dos fluxos alternativos (dados inválidos, obrigatórios ausentes, etc.).
+4. Validação dos resultados esperados.
+5. Registro de resultados obtidos (sucesso/falha).

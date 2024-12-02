@@ -1,3 +1,5 @@
+**3. Escopo do Teste**
+
 Funcionalidades abrangidas:
 
 * Cadastro, busca, atualização e remoção de alunos, professores e entidades.
